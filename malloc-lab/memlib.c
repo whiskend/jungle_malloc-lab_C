@@ -55,7 +55,7 @@ void mem_reset_brk()
  *    by incr bytes and returns the start address of the new area. In
  *    this model, the heap cannot be shrunk.
  */
-void *mem_sbrk(int incr) 
+void *mem_sbrk(int incr)  // 인자로 들어온 incr만큼 힙의 가용 블록을 늘려준다
 {
     char *old_brk = mem_brk;
 
